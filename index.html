@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>oppgave getacademy</title>
+  </head>
+  <body>
+    <div id="maindiv"></div>
+
+    <button onclick="knapp(2)">2</button>
+    <button onclick="knapp(3)">3</button>
+    <button onclick="knapp(9)">9</button>
+
+    <script>
+      let Tall = 0;
+
+      function add() {
+        document.getElementById("maindiv").innerHTML = Tall;
+      }
+
+      function knapp(number) {
+        Tall += number;
+        add();
+      }
+    </script>
+  </body>
+</html>
